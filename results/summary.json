@@ -1,0 +1,578 @@
+{
+  "source": "NYC DCWP Legally Operating Businesses (w7w3-xahh), premises licenses",
+  "rows_pulled": 57330,
+  "positive_pairs": 7017,
+  "positive_pairs_entity_suffix": 3941,
+  "random_negatives": 7017,
+  "hard_negatives": 4862,
+  "pair_classes": {
+    "share_no_word": [
+      4037,
+      57.5
+    ],
+    "share_a_word": [
+      2166,
+      30.9
+    ],
+    "identical_after_normalizing": [
+      491,
+      7.0
+    ],
+    "identical_raw": [
+      323,
+      4.6
+    ]
+  },
+  "pairs_rescued_by_acronym_rule": [
+    21,
+    0.3
+  ],
+  "trade_names_used_by_2plus_entities": 230,
+  "positive_pairs_whose_trade_name_is_shared": [
+    805,
+    11.5
+  ],
+  "top_shared_trade_names": [
+    [
+      "BP",
+      34
+    ],
+    [
+      "7 ELEVEN STORE A",
+      28
+    ],
+    [
+      "7 ELEVEN STORE B",
+      24
+    ],
+    [
+      "METRO BY T MOBILE",
+      18
+    ],
+    [
+      "T MOBILE",
+      15
+    ],
+    [
+      "BOOST MOBILE",
+      14
+    ],
+    [
+      "KEY FOOD",
+      13
+    ],
+    [
+      "GGMC",
+      12
+    ],
+    [
+      "TOTAL WIRELESS",
+      12
+    ],
+    [
+      "7 ELEVEN STORE C",
+      11
+    ],
+    [
+      "SHELL",
+      10
+    ],
+    [
+      "MOBIL",
+      10
+    ],
+    [
+      "WIRELESSONE",
+      9
+    ],
+    [
+      "AT AND T",
+      9
+    ],
+    [
+      "CONSTRUCTION",
+      8
+    ]
+  ],
+  "matchers": {
+    "exact": {
+      "auc_vs_random": 0.523,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.6": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.7": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.8": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.9": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "1.0": {
+          "true_pair_pass_pct": 4.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        }
+      }
+    },
+    "normalized_exact": {
+      "auc_vs_random": 0.558,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        },
+        "0.6": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        },
+        "0.7": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        },
+        "0.8": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        },
+        "0.9": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        },
+        "1.0": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        }
+      }
+    },
+    "jaro_winkler": {
+      "auc_vs_random": 0.711,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 72.8,
+          "random_wrong_pass_pct": 50.32,
+          "hard_wrong_pass_pct": 85.21
+        },
+        "0.6": {
+          "true_pair_pass_pct": 45.6,
+          "random_wrong_pass_pct": 9.59,
+          "hard_wrong_pass_pct": 50.35
+        },
+        "0.7": {
+          "true_pair_pass_pct": 34.2,
+          "random_wrong_pass_pct": 0.71,
+          "hard_wrong_pass_pct": 18.24
+        },
+        "0.8": {
+          "true_pair_pass_pct": 27.5,
+          "random_wrong_pass_pct": 0.06,
+          "hard_wrong_pass_pct": 6.6
+        },
+        "0.9": {
+          "true_pair_pass_pct": 16.8,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.72
+        },
+        "1.0": {
+          "true_pair_pass_pct": 11.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        }
+      }
+    },
+    "token_sort": {
+      "auc_vs_random": 0.731,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 34.6,
+          "random_wrong_pass_pct": 1.15,
+          "hard_wrong_pass_pct": 40.44
+        },
+        "0.6": {
+          "true_pair_pass_pct": 26.2,
+          "random_wrong_pass_pct": 0.31,
+          "hard_wrong_pass_pct": 19.58
+        },
+        "0.7": {
+          "true_pair_pass_pct": 19.6,
+          "random_wrong_pass_pct": 0.07,
+          "hard_wrong_pass_pct": 6.6
+        },
+        "0.8": {
+          "true_pair_pass_pct": 15.0,
+          "random_wrong_pass_pct": 0.01,
+          "hard_wrong_pass_pct": 1.05
+        },
+        "0.9": {
+          "true_pair_pass_pct": 12.9,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.14
+        },
+        "1.0": {
+          "true_pair_pass_pct": 11.8,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.08
+        }
+      }
+    },
+    "token_containment": {
+      "auc_vs_random": 0.703,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 36.1,
+          "random_wrong_pass_pct": 0.58,
+          "hard_wrong_pass_pct": 49.2
+        },
+        "0.6": {
+          "true_pair_pass_pct": 23.5,
+          "random_wrong_pass_pct": 0.09,
+          "hard_wrong_pass_pct": 4.4
+        },
+        "0.7": {
+          "true_pair_pass_pct": 20.9,
+          "random_wrong_pass_pct": 0.01,
+          "hard_wrong_pass_pct": 2.37
+        },
+        "0.8": {
+          "true_pair_pass_pct": 19.8,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "0.9": {
+          "true_pair_pass_pct": 19.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "1.0": {
+          "true_pair_pass_pct": 19.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        }
+      }
+    },
+    "idf_containment": {
+      "auc_vs_random": 0.704,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 30.8,
+          "random_wrong_pass_pct": 0.09,
+          "hard_wrong_pass_pct": 11.35
+        },
+        "0.6": {
+          "true_pair_pass_pct": 26.2,
+          "random_wrong_pass_pct": 0.06,
+          "hard_wrong_pass_pct": 4.87
+        },
+        "0.7": {
+          "true_pair_pass_pct": 22.9,
+          "random_wrong_pass_pct": 0.01,
+          "hard_wrong_pass_pct": 3.23
+        },
+        "0.8": {
+          "true_pair_pass_pct": 19.9,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "0.9": {
+          "true_pair_pass_pct": 19.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "1.0": {
+          "true_pair_pass_pct": 19.6,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        }
+      }
+    },
+    "acronym": {
+      "auc_vs_random": 0.501,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.6": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.7": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.8": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "0.9": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        },
+        "1.0": {
+          "true_pair_pass_pct": 0.3,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 0.0
+        }
+      }
+    },
+    "combined_idf_plus_acronym": {
+      "auc_vs_random": 0.705,
+      "by_threshold": {
+        "0.5": {
+          "true_pair_pass_pct": 31.1,
+          "random_wrong_pass_pct": 0.09,
+          "hard_wrong_pass_pct": 11.35
+        },
+        "0.6": {
+          "true_pair_pass_pct": 26.5,
+          "random_wrong_pass_pct": 0.06,
+          "hard_wrong_pass_pct": 4.87
+        },
+        "0.7": {
+          "true_pair_pass_pct": 23.2,
+          "random_wrong_pass_pct": 0.01,
+          "hard_wrong_pass_pct": 3.23
+        },
+        "0.8": {
+          "true_pair_pass_pct": 20.2,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "0.9": {
+          "true_pair_pass_pct": 19.9,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        },
+        "1.0": {
+          "true_pair_pass_pct": 19.9,
+          "random_wrong_pass_pct": 0.0,
+          "hard_wrong_pass_pct": 2.1
+        }
+      }
+    }
+  },
+  "category_matcher": "combined_idf_plus_acronym",
+  "categories_100plus": [
+    [
+      "Home Improvement Contractor",
+      2568,
+      21.5,
+      56.0
+    ],
+    [
+      "Tobacco Retail Dealer",
+      1036,
+      12.9,
+      67.2
+    ],
+    [
+      "Secondhand Dealer - General",
+      795,
+      16.1,
+      61.1
+    ],
+    [
+      "Electronics Store",
+      557,
+      26.6,
+      56.7
+    ],
+    [
+      "Stoop Line Stand",
+      504,
+      15.9,
+      61.7
+    ],
+    [
+      "Dealer In Products For The Disabled",
+      303,
+      29.0,
+      38.6
+    ],
+    [
+      "Debt Collection Agency",
+      234,
+      30.3,
+      48.3
+    ],
+    [
+      "Electronic & Home Appliance Service Dealer",
+      201,
+      21.9,
+      62.2
+    ],
+    [
+      "Secondhand Dealer - Auto",
+      165,
+      9.1,
+      54.5
+    ],
+    [
+      "Garage & Parking Lot",
+      131,
+      23.7,
+      48.9
+    ],
+    [
+      "Electronic Cigarette Dealer",
+      121,
+      19.8,
+      61.2
+    ]
+  ],
+  "examples_company_pairs": {
+    "share_no_word": [
+      [
+        "1581 HYLAN BLVD AUTO LLC",
+        "ISLAND KIA",
+        "Secondhand Dealer - Auto",
+        0.0
+      ],
+      [
+        "MJGG Corp",
+        "BHI Building Services",
+        "Home Improvement Contractor",
+        0.0
+      ],
+      [
+        "Collection Recovery Services, Inc",
+        "CRS",
+        "Debt Collection Agency",
+        1.0
+      ],
+      [
+        "117 MORNINGSIDE INC.",
+        "SHELL",
+        "Tobacco Retail Dealer",
+        0.0
+      ],
+      [
+        "9 ONE 4 LLC",
+        "DAWA 91",
+        "Stoop Line Stand",
+        0.0
+      ]
+    ],
+    "share_a_word": [
+      [
+        "MAN-DELL FOOD STORES INC.",
+        "KEY FOOD",
+        "Stoop Line Stand",
+        0.39
+      ],
+      [
+        "THE STOP & SHOP SUPERMARKET COMPANY LLC",
+        "STOP & SHOP #506",
+        "Tobacco Retail Dealer",
+        1.0
+      ],
+      [
+        "NICHE INDUSTRIES LLC",
+        "The Niche Shop",
+        "Secondhand Dealer - General",
+        0.66
+      ],
+      [
+        "RAPID RESPONSE REMEDIATION INC",
+        "RAPID CONSTRUCTION & MANAGEMENT",
+        "Home Improvement Contractor",
+        0.43
+      ],
+      [
+        "EAST STAR PHARMACY INC",
+        "TAINO PHARMACY",
+        "Dealer In Products For The Disabled",
+        0.36
+      ]
+    ],
+    "identical_after_normalizing": [
+      [
+        "REPAIR WIZ, INC",
+        "repair wiz",
+        "Secondhand Dealer - General",
+        1.0
+      ],
+      [
+        "GAMESTOP, INC.",
+        "GAMESTOP # 3598",
+        "Secondhand Dealer - General",
+        1.0
+      ],
+      [
+        "BK INVESTORS HOLDINGS LLC",
+        "BK INVESTORS HOLDINGS",
+        "Home Improvement Contractor",
+        1.0
+      ],
+      [
+        "Monomono, Inc.",
+        "MONOMONO",
+        "Stoop Line Stand",
+        1.0
+      ],
+      [
+        "M & N JEWELERS CORP",
+        "M & N JEWELERS",
+        "Pawnbroker",
+        1.0
+      ]
+    ],
+    "identical_raw": [
+      [
+        "CRYSTALIA GLASS LLC",
+        "CRYSTALIA GLASS LLC",
+        "Home Improvement Contractor",
+        1.0
+      ],
+      [
+        "Outside Design Build Inc.",
+        "Outside Design Build Inc.",
+        "Home Improvement Contractor",
+        1.0
+      ],
+      [
+        "2R ACCESSORIES INC",
+        "2R ACCESSORIES INC",
+        "Electronics Store",
+        1.0
+      ],
+      [
+        "PELUCHE SOUND SHOP LLC",
+        "Peluche sound shop LLC",
+        "Electronics Store",
+        1.0
+      ],
+      [
+        "FPS CONTRACTING INC.",
+        "FPS CONTRACTING INC.",
+        "Home Improvement Contractor",
+        1.0
+      ]
+    ]
+  }
+}
